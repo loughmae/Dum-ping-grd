@@ -1,11 +1,4 @@
 __pycache__/
 *.pyc
-*.egg-info/
-.pytest_cache/
-build/
-dist/
-
-data/raw/
-data/processed/
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+role_assignments.csv
+data/
